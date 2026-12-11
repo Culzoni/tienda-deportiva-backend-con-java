@@ -1,15 +1,10 @@
-services: 
+services:
   postgres:
     image: postgres:16-alpine
-    container_name: tienda_deportiva_db
+    container_name: tienda_postgres
     environment:
-      POSTGRES_USER: tienda_db
-      POSTGRES_PASSWORD: admin
-      POSTGRES_DB: password123
+      POSTGRES_DB: tienda_db
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password123
     ports:
-      - "5432:5432"
-    volumes:
-      - postgres_data:/var/lib/postgresql/data
-
-volumes:
-  postgres_data:
+      - "5433:5432"
