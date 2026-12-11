@@ -17,9 +17,9 @@ public class ProductoController {
     public List<Producto> listarProductos() {
         List<Producto> lista = new ArrayList<>();
 
-        lista.add(new Producto(1L, "Camiseta Titular Argentina", "Indumentaria", 89999.0, 15));
-        lista.add(new Producto(2L, "Pelota Profesional Nº 5", "Accesorios", 54500.0, 8));
-        lista.add(new Producto(3L, "Zapatillas Running Pro", "Calzado", 135000.0, 5));
+        lista.add(new Producto(1L, "Zapatillas Running", "Zapatillas para correr", 85000.0, "/vite.svg"));
+        lista.add(new Producto(2L, "Remera Deportiva", "Remera de tela transpirable para mantenerte fresco durante el entrenamiento", 25000.0, "/vite.svg"));
+        lista.add(new Producto(3L, "Pantalon Deportivo", "Pantalon comodo con bolsillos con cierre y ajuste elastico en la cintura", 40000.0, "/vite.svg"));
 
         return lista;
     }
